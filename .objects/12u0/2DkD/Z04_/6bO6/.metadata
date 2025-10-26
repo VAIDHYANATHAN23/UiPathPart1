@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Check Date",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "6bO6vuL1yEWEm5MlJlXXww",
+  "Reference": "RYCAuHDlF0um_nqeFV94Yw/6bO6vuL1yEWEm5MlJlXXww",
+  "ParentRef": "RYCAuHDlF0um_nqeFV94Yw/Z04_rLbVCEC7Fsb7sKyJIg",
+  "Created": "2025-10-25T07:05:45.1674961Z",
+  "Updated": "2025-10-25T07:05:45.1674961Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

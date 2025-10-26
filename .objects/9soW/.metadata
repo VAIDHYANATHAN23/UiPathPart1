@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Complete UiPath Assignment and 4 more pages - Personal - Microsoft​ Edge",
+  "Type": "App",
+  "Id": "9soWDHf4hUehVGSFfHnIyQ",
+  "Reference": "RYCAuHDlF0um_nqeFV94Yw/9soWDHf4hUehVGSFfHnIyQ",
+  "Created": "2025-10-24T18:28:17.6051224Z",
+  "Updated": "2025-10-24T18:28:17.6051224Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

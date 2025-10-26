@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="pwu-WDRUzkuvpf1wNBr2gQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/107866395" CVScreenId="b6eaf85e-d329-4172-bdf6-aa447c7f6e44" CvElementArea="380, 556, 261, 45" CvTextArea="422, 567, 202, 22" CvTextArgument="Download Check Request" CvType="Button" DesignTimeRectangle="383, 557, 256, 42" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname=' Download Check Request' tag='BUTTON' /&gt;" Guid="2e6cc637-0042-458c-8e58-2285dc9755ee" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b6eaf85e-d329-4172-bdf6-aa447c7f6e44" CvTextArea="381, 495, 156, 26" CvTextArgument="Check Request" CvType="Text" DesignTimeRectangle="383, 495, 466, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H4' type='' class='' aaname='Check Request' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Check Request' /&gt;" Guid="8df611c7-1cf2-4e70-8b83-97936aad4a08" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0e65b3588450383fa3867da0282a643f.png" xmlns="">0ZcpKlYP7yUiGFtDXBpkhkw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

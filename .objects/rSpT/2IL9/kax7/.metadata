@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Save As",
+  "Type": "Screen",
+  "Id": "kax7wcxBg0mRAC6uuW1_yg",
+  "Reference": "RYCAuHDlF0um_nqeFV94Yw/kax7wcxBg0mRAC6uuW1_yg",
+  "ParentRef": "RYCAuHDlF0um_nqeFV94Yw/2IL9OpHuR0Sk7xtl_pY5qQ",
+  "Created": "2025-10-25T18:15:23.6470781Z",
+  "Updated": "2025-10-25T18:15:23.6470781Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

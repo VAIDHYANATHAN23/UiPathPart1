@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="AsyWg39kikuCen57uWJBcg" Reference="RYCAuHDlF0um_nqeFV94Yw/7aAsSKMX9EmfSVyjJNlv2Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/testdata/checks/27/Check-Request-For-60514062.pdf" CVScreenId="d88b0d70-ff04-48e2-8e25-81fbc926059f" CvType="AnyWordGroup" DesignTimeRectangle="709, 898, 227, 21" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="190991e1-4a38-4429-9aa6-715f43ed439e" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Check-Request-For-60514062.pdf' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d88b0d70-ff04-48e2-8e25-81fbc926059f" CvTextArea="709, 856, 108, 20" CvTextArgument="Check Date" CvType="Text" DesignTimeRectangle="709, 855, 108, 20" ElementType="Text" Guid="9a10dbd6-97f5-4f3b-9fac-5a8a9652086f" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="aab07c649c20048d6922790ea8242879.png" xmlns="">0yGmh7aP4RkOycWwkc2TvsA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

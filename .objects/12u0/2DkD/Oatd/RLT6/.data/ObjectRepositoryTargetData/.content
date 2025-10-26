@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mSDlx7Qwi0-V-Rb85m2i0w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/107866395" CVScreenId="c4b8dcc9-4840-4509-88bf-5996e729c997" CvElementArea="884, 733, 200, 46" CvTextArea="925, 746, 141, 20" CvTextArgument="Update Work Item" CvType="Button" DesignTimeRectangle="887, 734, 195, 42" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname=' Update Work Item' tag='BUTTON' /&gt;" Guid="ce0bc846-79f7-4967-b5aa-26bbb08c2cdf" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c4b8dcc9-4840-4509-88bf-5996e729c997" CvElementArea="380, 620, 261, 45" CvTextArea="422, 632, 202, 21" CvTextArgument="Download Check Request" CvType="Button" DesignTimeRectangle="383, 622, 256, 42" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname=' Download Check Request' tag='BUTTON' type='button' class='btn btn-primary' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Download Check Request' /&gt;" Guid="c95da127-a3d4-4f2d-afe3-6ebf930b0413" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ee9c9d9d4308636c6d6269884582cb92.png" xmlns="">0za509bBnbEKRC2UbJ3jfUg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

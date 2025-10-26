@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kaH_eeAVlE6ZU2Ql67B3Tw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/testdata/checks/27/Check-Request-For-60514062.pdf" CVScreenId="c090d0f2-d5d2-4b26-b79c-a42c69d7e4fa" CvType="AnyWordGroup" DesignTimeRectangle="709, 700, 250, 20" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="06c67c88-58fa-4925-adaf-dcce99232cb0" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Check-Request-For-60514062.pdf' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d610abf86769f5e8889a9418d0d81b43.png" xmlns="">0dmUYldr37kWq4_hsyFhAsw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

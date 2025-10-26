@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="op49PyeA2keirCZzNDGKUQ" Reference="RYCAuHDlF0um_nqeFV94Yw/xYMZsdxuqUehckkoIrYoNg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="4ee1af44-c1bc-4789-8fa8-508c13d716e2" CvType="AnyWordGroup" DesignTimeRectangle="842, 624, 190, 20" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="a360a2ae-bdf1-41cb-a7ac-06d80279072b" ScopeSelectorArgument="&lt;ctrl name='Client Name:*' role='text' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="4ee1af44-c1bc-4789-8fa8-508c13d716e2" CvTextArea="709, 626, 118, 18" CvTextArgument="Client Name" CvType="Text" DesignTimeRectangle="709, 626, 118, 18" ElementType="Text" Guid="042290b3-7ff9-47ad-801d-a7fb002137c1" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="aaf3b5942a667b23f6a47d60ce9fb600.png" xmlns="">0lg23P2ky2EqJVYSUQnR8kQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

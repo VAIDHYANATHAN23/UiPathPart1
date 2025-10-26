@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GLqQ4nAle0qSsj-VH_JEcQ" Reference="RYCAuHDlF0um_nqeFV94Yw/aoHVfVxNl0u-e5rVQhBXAQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/testdata/checks/27/Check-Request-For-60514062.pdf" CVScreenId="2701933e-4a51-460d-948c-f11124003960" CvType="AnyWordGroup" DesignTimeRectangle="842, 623, 190, 20" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="8f90ad69-f9dc-4895-8c06-8b04f4130ed7" ScopeSelectorArgument="&lt;html title='ACME System 1 - Work Items - Work Item Details' /&gt;&lt;webctrl id='work-item-details' tag='DIV' /&gt;&lt;webctrl aaname='Client Name:' tag='P' /&gt;&lt;webctrl tag='SPAN' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="2701933e-4a51-460d-948c-f11124003960" CvTextArea="709, 626, 118, 18" CvTextArgument="Client Name" CvType="Text" DesignTimeRectangle="709, 625, 118, 20" ElementType="Text" Guid="6046f4ab-ae3a-4302-b9c8-a147821c32c1" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="499d9185bba751b1fcde859987138898.png" xmlns="">0TNKc2LpggUGvuV9wXSZonQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

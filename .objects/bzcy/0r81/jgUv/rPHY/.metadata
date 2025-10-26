@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chance Strittmatter PU2…(1)",
+  "Type": "Element",
+  "Id": "rPHYTT0ox0alAOsLYHYLQw",
+  "Reference": "RYCAuHDlF0um_nqeFV94Yw/rPHYTT0ox0alAOsLYHYLQw",
+  "ParentRef": "RYCAuHDlF0um_nqeFV94Yw/jgUvTTZzcESaFdREGEhwxA",
+  "Created": "2025-10-25T16:29:08.146829Z",
+  "Updated": "2025-10-25T16:29:08.146829Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
